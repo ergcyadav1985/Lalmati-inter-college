@@ -1,5 +1,5 @@
 // Add the official college email address below before publishing.
-const COLLEGE_EMAIL = ""; // Example: "office@your-school-domain.org" — replace with the verified address.
+const COLLEGE_EMAIL = "shubhamsingh4948@gmail.com"; // Example: "office@your-school-domain.org" — replace with the verified address.
 
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".main-nav");
